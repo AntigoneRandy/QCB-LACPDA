@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the official PyTorch implementation required to replicate the primary results presented in the paper "Purifying Quantization-conditioned Backdoors via Layer-wise Activation Correction with Distribution Approximation" for ICML 2024.
+This repository contains the official PyTorch implementation required to replicate the primary results presented in the paper "Purifying Quantization-conditioned Backdoors via Layer-wise Activation Correction with Distribution Approximation" for ICML 2024. Paper updates and corrections to the published version are documented in the repository Wiki.
 
 ## Setup Instructions
 
